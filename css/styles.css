@@ -27,8 +27,6 @@ h3{font-size:20px;line-height:1.3;font-weight:700}
 .soft{background:var(--surface-soft)}
 .under{margin-top:var(--space-5)}
 .sub{margin-top:var(--space-3);max-width:var(--text-max)}
-.note{margin-top:var(--space-4);max-width:var(--text-max)}
-.note+.note{margin-top:var(--space-2)}
 .ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* Buttons */
@@ -57,22 +55,24 @@ h3{font-size:20px;line-height:1.3;font-weight:700}
 .steps h2{font-size:20px;line-height:1.3;font-weight:700;letter-spacing:0;padding-top:11px}
 .steps p{grid-column:2;color:var(--ink-muted)}
 
-/* Services */
-.services{display:grid;grid-template-columns:3fr 2fr;gap:var(--space-4)}
-.service{display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-3);padding:var(--space-4);border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--surface)}
-.service p{color:var(--ink-muted)}
-.service-lead{background:var(--brand-tint);border-color:var(--brand-tint)}
-.service-lead h3{font-size:26px;line-height:1.25;letter-spacing:-.01em}
-.service-lead p{color:var(--ink)}
+/* Services: two matching cards with one line across the full width under them */
+.services{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)}
+.service{padding:var(--space-5);border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--surface)}
+.service h3{font-size:26px;line-height:1.25;letter-spacing:-.01em}
+.service p{margin-top:var(--space-3);color:var(--ink-muted)}
+.ask{grid-column:1/-1;text-align:center;padding:var(--space-4) var(--space-5);border-radius:var(--radius-lg);background:var(--brand-tint)}
 
-/* Two columns: about, questions */
+/* About: photo and story side by side, same width and height */
+.half{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4) var(--space-6);align-items:center}
+
+/* Two columns: questions */
 .two{display:grid;grid-template-columns:4fr 7fr;gap:var(--space-5) var(--space-6);align-items:start}
 dt{font-size:20px;line-height:1.3;font-weight:700}
 dd{margin:var(--space-2) 0 var(--space-5);max-width:var(--text-max);color:var(--ink-muted)}
 dd:last-child{margin-bottom:0}
 
 /* Photo spot */
-.photo{display:grid;place-items:center;aspect-ratio:4/3;padding:var(--space-5);border-radius:var(--radius-lg);background:var(--surface-soft)}
+.photo{display:grid;place-items:center;aspect-ratio:16/9;padding:var(--space-5);border-radius:var(--radius-lg);background:var(--surface-soft)}
 .photo img{width:100%;max-width:280px;height:auto}
 
 /* Footer */
@@ -112,7 +112,7 @@ dd:last-child{margin-bottom:0}
 }
 
 @media(max-width:860px){
- .hero,.two{grid-template-columns:minmax(0,1fr);gap:var(--space-5)}
+ .hero,.two,.half{grid-template-columns:minmax(0,1fr);gap:var(--space-5)}
 }
 @media(max-width:640px){
  h1{font-size:38px;line-height:1.1;letter-spacing:-.015em}
@@ -128,6 +128,9 @@ dd:last-child{margin-bottom:0}
  .steps h2{font-size:20px;line-height:1.3;letter-spacing:0}
  .steps li{padding-bottom:var(--space-5)}
  .services{grid-template-columns:minmax(0,1fr)}
+ .service,.ask{padding:var(--space-4)}
+ .ask{text-align:left}
+ .service h3{font-size:20px;line-height:1.3;letter-spacing:0}
  body{padding-bottom:65px}
  .contact-bar{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-2);position:fixed;inset:auto 0 0;padding:var(--space-2) var(--space-3);background:var(--surface);border-top:1px solid var(--line)}
  .contact-bar.away{display:none}
