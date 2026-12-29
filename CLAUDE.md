@@ -9,7 +9,7 @@
 - Central vac repair, updates and service only. Never offer new installs, and leave out any line saying they are not offered (Bill's request). Handy work stays one short "ask us" line.
 - Service area: the Melbourne area, Space Coast, Treasure Coast and Orlando, up to about 90 minutes from West Melbourne. Melbourne leads. Never say South Florida. The towns on the page and in the structured data must match, and all of them belong on the Google profile too.
 - Based in West Melbourne, FL. Publish the town and state only. The street address is private and never goes in this public repository.
-- Call or text (609) 703-8404 is the main action. The quote form comes second and delivers through Web3Forms to the business Gmail. It stays hidden until its `access_key` in `index.html` is set. Never publish the Gmail address on the page.
+- Call or text (609) 703-8404 is the main action. The quote form is off until its email inbox exists.
 - Say "over 30 years" of experience, never "the most experience". Do not mention licensing or insurance.
 - Never publish a guessed fact or a placeholder phone number. Leave it out and say so in the pull request.
 - No em dashes in visible text.
