@@ -1,15 +1,15 @@
 # florida-central-vac
 
-Website for Florida Central Vac: central vacuum repair and service in and around Melbourne, Florida.
+Website for Florida Central Vac: central vac repair in Melbourne, Florida and across the Space Coast.
 
-The site is one page, `index.html`, with no build step. It is meant to be served by GitHub Pages from the `main` branch, root folder. Once Pages is on, every change merged to `main` goes live.
+Served by GitHub Pages from `main`, with no build step. Every change merged to `main` goes live. House rules are in `CLAUDE.md`.
 
 ## Before launch
 
-The page is a preview. Highlighted text is unconfirmed.
+- [ ] Final approval from Bill
+- [ ] Remove the `noindex` line in `index.html` so search engines can list the site
 
-- [ ] Confirm the business name, phone, hours, towns, services and other highlighted details, then remove the `<mark>` tags
-- [ ] Connect the contact form to an inbox (it sends nothing yet)
-- [ ] Add phone, hours and web address to the structured data
-- [ ] Remove the preview bar
-- [ ] Remove the `noindex` line so search engines can list the site
+## Later
+
+- [ ] Replace the logo in the "Meet Bill Taylor" section with a real photo
+- [ ] Bring back the quote form once its email inbox exists
