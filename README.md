@@ -7,9 +7,11 @@ Served by GitHub Pages from `main`, with no build step. Every change merged to `
 ## Before launch
 
 - [ ] Final approval from Bill
-- [ ] Remove the `noindex` line in `index.html` so search engines can list the site
+- [ ] The domain loads over HTTPS
+- [ ] Change the robots line in `index.html` from `noindex` to `index, follow, max-image-preview:large`
 
 ## Later
 
-- [ ] Replace the logo in the "Meet Bill Taylor" section with a real photo
+- [ ] Replace the logo in the "Meet Bill Taylor" section with a real photo, with alt text that says what it shows, and add it to the structured data
 - [ ] Bring back the quote form once its email inbox exists
+- [ ] Add the Google profile link to the structured data (`sameAs`) once it is claimed

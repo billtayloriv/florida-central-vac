@@ -12,4 +12,6 @@
 - Say "over 30 years" of experience, never "the most experience". Do not mention licensing or insurance.
 - Never publish a guessed fact or a placeholder phone number. Leave it out and say so in the pull request.
 - No em dashes in visible text.
-- Structured data in `index.html` must match what the page says. Keep the title, description and canonical link. Update `sitemap.xml` when pages change.
+- Structured data in `index.html` must match what the page says. Keep the title, description, canonical link and share tags. Update `sitemap.xml` (and its `lastmod` date) when pages change.
+- Every fact a customer or an AI assistant needs stays as plain text in the HTML, not in an image or a script. Never block search or AI crawlers in `robots.txt`.
+- An "update" can include replacing the main power unit.
