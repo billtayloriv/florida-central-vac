@@ -6,6 +6,10 @@ Served by GitHub Pages from `main`, with no build step. Every change merged to `
 
 ## Before launch
 
-- [ ] Add the real phone number: call buttons, `tel:` and `sms:` links, structured data
-- [ ] Connect the quote form to an inbox (`js/main.js`) and remove its preview note
+- [ ] Final approval from Bill
 - [ ] Remove the `noindex` line in `index.html` so search engines can list the site
+
+## Later
+
+- [ ] Replace the logo in the "Meet Bill Taylor" section with a real photo
+- [ ] Bring back the quote form once its email inbox exists
