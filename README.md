@@ -1,6 +1,6 @@
 # florida-central-vac
 
-Website for Florida Central Vac: central vac repair in Melbourne, Florida and across the Space Coast.
+Website for Florida Central Vac: central vac repair in the Melbourne, Florida area, Space Coast and Treasure Coast.
 
 Served by GitHub Pages from `main`, with no build step. Every change merged to `main` goes live. House rules are in `CLAUDE.md`.
 
