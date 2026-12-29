@@ -5,6 +5,7 @@
 - Never edit or delete `CNAME`. It connects the domain.
 - Keep it simple and direct. Before adding a section, ask what can be cut.
 - Look and voice follow the Florida Central Vac design system: https://claude.ai/artifact/QnYpAeKX21dqCPL3iiA48Z. Read it before any visual or copy change. Its values live in `:root` in `css/styles.css`.
+- Hover motion matches tayloredsuccessmanagement.com, at Bill's request. This overrides the design system's "hover changes color only" and "no shadows" rules, for hover only. Always respect `prefers-reduced-motion`.
 - Central vac repair, updates and service only. No new installs. Handy work stays one short "ask us" line.
 - Call or text (609) 703-8404 is the main action. The quote form is off until its email inbox exists.
 - Say "over 30 years" of experience, never "the most experience". Do not mention licensing or insurance.
