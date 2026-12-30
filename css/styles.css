@@ -19,14 +19,15 @@ a{color:var(--brand)}
 :focus-visible{outline:3px solid var(--brand);outline-offset:3px}
 h1{font-size:56px;line-height:1.05;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
 h2{font-size:36px;line-height:1.15;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+p{text-wrap:pretty}
 h3{font-size:20px;line-height:1.3;font-weight:700}
 .lead{font-size:20px;line-height:1.5;max-width:var(--text-max)}
 .muted{color:var(--ink-muted)}
 .in{max-width:calc(var(--page-max) + 2*var(--space-4));margin:auto;padding-inline:var(--space-4)}
-.band{padding-block:var(--space-7)}
+.band{padding-block:var(--space-6)}
 .soft{background:var(--surface-soft)}
-.under{margin-top:var(--space-5)}
-.sub{margin-top:var(--space-3);max-width:var(--text-max)}
+.under{margin-top:var(--space-4)}
+.sub{margin-top:var(--space-2);max-width:var(--text-max)}
 .ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* Buttons */
@@ -45,10 +46,11 @@ h3{font-size:20px;line-height:1.3;font-weight:700}
 .site-header nav a:not(.btn):hover{color:var(--brand)}
 
 /* Hero: the promise on the left, the three steps on the right, joined by the hose from the logo */
-.hero{display:grid;grid-template-columns:7fr 5fr;gap:var(--space-6) var(--space-7);align-items:center;padding-block:var(--space-7)}
-.hero .lead{margin-top:var(--space-4)}
-.acts{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-4);margin-top:var(--space-5)}
-.steps li{position:relative;display:grid;grid-template-columns:var(--tap-min) 1fr;column-gap:var(--space-4);padding-bottom:var(--space-6)}
+.hero{display:grid;grid-template-columns:7fr 5fr;gap:var(--space-5) var(--space-6);align-items:center;padding-block:var(--space-6)}
+.hero .lead{margin-top:var(--space-3)}
+.acts{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-3);margin-top:var(--space-4)}
+.steps{padding:var(--space-5);border-radius:var(--radius-lg);background:var(--brand-tint)}
+.steps li{position:relative;display:grid;grid-template-columns:var(--tap-min) 1fr;column-gap:var(--space-4);padding-bottom:var(--space-5)}
 .steps li:last-child{padding-bottom:0}
 .steps li:not(:last-child)::before{content:"";position:absolute;left:14px;top:52px;bottom:4px;width:20px;background:linear-gradient(var(--brand) 75%,transparent 0) 0 0/100% 12px round}
 .steps .n{display:grid;place-items:center;width:var(--tap-min);height:var(--tap-min);border-radius:50%;background:var(--brand);color:var(--on-brand);font-size:20px;font-weight:800}
@@ -57,49 +59,55 @@ h3{font-size:20px;line-height:1.3;font-weight:700}
 
 /* Services: two matching cards with one line across the full width under them */
 .services{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)}
-.service{padding:var(--space-5);border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--surface)}
+.service{padding:var(--space-4) var(--space-5);border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--surface)}
 .service h3{font-size:26px;line-height:1.25;letter-spacing:-.01em}
-.service p{margin-top:var(--space-3);color:var(--ink-muted)}
-.ask{grid-column:1/-1;text-align:center;padding:var(--space-4) var(--space-5);border-radius:var(--radius-lg);background:var(--brand-tint)}
+.service p{margin-top:var(--space-2);color:var(--ink-muted)}
+.ask{grid-column:1/-1;text-align:center;padding:var(--space-3) var(--space-5);border-radius:var(--radius-lg);background:var(--brand-tint)}
 
-/* About: photo and story side by side, same width and height */
-.half{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4) var(--space-6);align-items:center}
+/* About: the years on the left, the story on the right */
+.half{display:grid;grid-template-columns:5fr 7fr;gap:var(--space-4) var(--space-6);align-items:center}
+.years{display:grid;align-content:center;padding:var(--space-5);border-radius:var(--radius-lg);background:var(--brand);color:var(--on-brand);font-size:20px;line-height:1.5}
+.years b{font-size:56px;line-height:1.05;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
 
-/* Two columns: questions */
-.two{display:grid;grid-template-columns:4fr 7fr;gap:var(--space-5) var(--space-6);align-items:start}
-.qa p{margin:var(--space-2) 0 var(--space-5);max-width:var(--text-max);color:var(--ink-muted)}
-.qa p:last-child{margin-bottom:0}
+/* Questions: even pairs */
+.qa{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4) var(--space-6)}
+.qa p{margin-top:var(--space-1);color:var(--ink-muted)}
 
-/* Photo spot */
-.photo{display:grid;place-items:center;aspect-ratio:16/9;padding:var(--space-5);border-radius:var(--radius-lg);background:var(--surface-soft)}
-.photo img{width:100%;max-width:280px;height:auto}
+/* Closing call: runs straight into the footer */
+.close{background:var(--brand);color:var(--on-brand)}
+.close .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-4) var(--space-6);padding-block:var(--space-6) var(--space-5)}
+.close .lead{margin-top:var(--space-2)}
+.close .acts{margin-top:0}
+.close .btn{border-color:var(--on-brand)}
+.close .btn-primary{background:var(--on-brand);color:var(--brand)}
+.close .btn-secondary{background:transparent;color:var(--on-brand)}
+.close .btn-primary:hover{background:var(--brand-tint);border-color:var(--brand-tint)}
+.close .btn-secondary:hover{background:var(--brand-deep)}
+.close :focus-visible{outline-color:var(--on-brand)}
 
 /* Footer */
 .site-footer{background:var(--brand);color:var(--on-brand)}
-.site-footer .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-4) var(--space-5);padding-block:var(--space-5)}
-.site-footer img{display:block;width:200px;height:auto}
-.site-footer a{display:inline-flex;align-items:center;min-height:var(--tap-min);color:var(--on-brand);font-weight:700;font-size:16px;text-decoration:none}
-.site-footer .links{display:flex;flex-wrap:wrap;gap:0 var(--space-4)}
+.site-footer .in::before{content:"";flex:0 0 100%;height:1px;background:var(--on-brand);opacity:.25}
+.site-footer .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-4) var(--space-5);padding-block:0 var(--space-4)}
+.site-footer img{display:block;width:160px;height:auto}
 .site-footer p{font-size:15px;line-height:1.5}
-.site-footer :focus-visible{outline-color:var(--on-brand)}
 
 /* Phone bar */
 .contact-bar{display:none}
 
 /* Hover motion, matched to tayloredsuccessmanagement.com. Skipped for touch and for visitors who ask for less motion. */
-.site-header nav a:not(.btn),.site-footer a{position:relative}
-.site-header nav a:not(.btn)::after,.site-footer a::after{content:"";position:absolute;left:0;right:0;bottom:10px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:right}
-.site-header nav a:not(.btn):focus-visible::after,.site-footer a:focus-visible::after{transform:scaleX(1);transform-origin:left}
-.photo{overflow:hidden}
+.site-header nav a:not(.btn){position:relative}
+.site-header nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:10px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:right}
+.site-header nav a:not(.btn):focus-visible::after{transform:scaleX(1);transform-origin:left}
 @media(hover:hover){
- .site-header nav a:not(.btn):hover::after,.site-footer a:hover::after{transform:scaleX(1);transform-origin:left}
+ .site-header nav a:not(.btn):hover::after{transform:scaleX(1);transform-origin:left}
 }
 @media(prefers-reduced-motion:no-preference){
  .btn{transition:transform .15s ease,background-color .15s ease,border-color .15s ease}
  .service{transition:transform .25s ease,box-shadow .25s ease}
  .site-header img,.steps .n{transition:transform .25s ease}
- .photo img{transition:transform .35s ease}
- .site-header nav a:not(.btn)::after,.site-footer a::after{transition:transform .3s ease}
+ .years b{transform-origin:left;transition:transform .35s ease}
+ .site-header nav a:not(.btn)::after{transition:transform .3s ease}
  .site-header a:focus-visible img{transform:scale(1.06)}
 }
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
@@ -107,29 +115,34 @@ h3{font-size:20px;line-height:1.3;font-weight:700}
  .service:hover{transform:translateY(-6px);box-shadow:0 18px 34px rgba(19,32,26,.12)}
  .site-header a:hover img{transform:scale(1.06)}
  .steps li:hover .n{transform:scale(1.06)}
- .photo:hover img{transform:scale(1.07)}
+ .years:hover b{transform:scale(1.07)}
 }
 
 @media(max-width:860px){
- .hero,.two,.half{grid-template-columns:minmax(0,1fr);gap:var(--space-5)}
+ .hero,.half,.qa{grid-template-columns:minmax(0,1fr);gap:var(--space-4)}
 }
 @media(max-width:640px){
  h1{font-size:38px;line-height:1.1;letter-spacing:-.015em}
  h2{font-size:26px;line-height:1.25;font-weight:700;letter-spacing:-.01em}
  .in{padding-inline:var(--space-3)}
- .band{padding-block:var(--space-6)}
- .hero{padding-block:var(--space-5) var(--space-6)}
+ .band{padding-block:var(--space-5)}
+ .hero{padding-block:var(--space-4) var(--space-5)}
  .site-header .in{padding-block:var(--space-2)}
  html{scroll-padding-top:0}
  .site-header{position:static}
  .site-header nav{display:none}
- .acts .btn{flex:1 1 100%}
- .steps li{padding-bottom:var(--space-5)}
+ .acts{gap:var(--space-2)}
+ .acts .btn{flex:1 1 auto;padding-inline:var(--space-3)}
+ .close .in{padding-block:var(--space-5) var(--space-4)}
+ .close .acts{flex:1 1 100%}
+ .steps{padding:var(--space-4) var(--space-3)}
+ .steps li{column-gap:var(--space-3);padding-bottom:var(--space-4)}
+ .years{padding:var(--space-4)}
  .services{grid-template-columns:minmax(0,1fr)}
- .service,.ask{padding:var(--space-4)}
- .ask{text-align:left}
+ .services{gap:var(--space-3)}
+ .service,.ask{padding:var(--space-3)}
  .service h3{font-size:20px;line-height:1.3;letter-spacing:0}
- body{padding-bottom:65px}
+
  .contact-bar{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-2);position:fixed;inset:auto 0 0;padding:var(--space-2) var(--space-3);background:var(--surface);border-top:1px solid var(--line)}
  .contact-bar.away{display:none}
 }

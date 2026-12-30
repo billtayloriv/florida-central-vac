@@ -5,6 +5,7 @@
 - Never edit or delete `CNAME`. It connects the domain.
 - Keep it simple and direct. Before adding a section, ask what can be cut.
 - Look and voice follow the Florida Central Vac design system: https://claude.ai/artifact/QnYpAeKX21dqCPL3iiA48Z. Read it before any visual or copy change. Its values live in `:root` in `css/styles.css`.
+- Sections use tighter spacing than the design system (`space-6` on wide screens, `space-5` on phones) because Bill asked to optimize space. Keep blocks even and symmetrical.
 - Hover motion matches tayloredsuccessmanagement.com, at Bill's request. This overrides the design system's "hover changes color only" and "no shadows" rules, for hover only. Always respect `prefers-reduced-motion`.
 - Central vac repair, updates and service only. Never offer new installs, and leave out any line saying they are not offered (Bill's request). Handy work stays one short "ask us" line.
 - Service area: the Melbourne area, Space Coast, Treasure Coast and Orlando, up to about 90 minutes from West Melbourne. Melbourne leads. Never say South Florida. The towns on the page and in the structured data must match, and all of them belong on the Google profile too.
